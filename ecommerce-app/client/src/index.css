@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default theme */
+:root {
+  --color-primary: #2E86AB;
+  --color-secondary: #1B4F72;
+  --color-accent: #F39C12;
+  --color-background: #FFFFFF;
+  --color-surface: #F8F9FA;
+  --color-text: #212529;
+}
+
+[data-theme="dark"] {
+  --color-primary: #BB86FC;
+  --color-secondary: #03DAC6;
+  --color-accent: #CF6679;
+  --color-background: #1E1E2E;
+  --color-surface: #2D2D3F;
+  --color-text: #E1E1E1;
+}
+
+[data-theme="ocean"] {
+  --color-primary: #006994;
+  --color-secondary: #004D6E;
+  --color-accent: #00B4D8;
+  --color-background: #F0F8FF;
+  --color-surface: #E0F2FE;
+  --color-text: #0C2340;
+}
+
+[data-theme="forest"] {
+  --color-primary: #2D6A4F;
+  --color-secondary: #1B4332;
+  --color-accent: #74C69D;
+  --color-background: #F0FFF4;
+  --color-surface: #D8F3DC;
+  --color-text: #1B4332;
+}
+
+[data-theme="sunset"] {
+  --color-primary: #E76F51;
+  --color-secondary: #C1440E;
+  --color-accent: #F4A261;
+  --color-background: #FFF8F0;
+  --color-surface: #FDE8D8;
+  --color-text: #3D1A0A;
+}
+
+[data-theme="minimal"] {
+  --color-primary: #6B7280;
+  --color-secondary: #374151;
+  --color-accent: #9CA3AF;
+  --color-background: #FFFFFF;
+  --color-surface: #F9FAFB;
+  --color-text: #111827;
+}

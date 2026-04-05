@@ -1,0 +1,13 @@
+dist/
+dist-ssr/
+.vite/
+vite.config.ts.timestamp-*
+*.tsbuildinfo
+coverage/
+storybook-static/
+.env
+.env.local
+.env.production
+!.env.example
+.cache/
+*.local
